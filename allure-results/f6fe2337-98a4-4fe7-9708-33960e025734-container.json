@@ -1,0 +1,1 @@
+{"uuid":"f6fe2337-98a4-4fe7-9708-33960e025734","name":"reuse.BaseTest.checkFail","children":["6e7c8884-2a1d-4e11-84f4-8e75a8268ef9"],"description":"","befores":[],"afters":[{"name":"checkFail","status":"broken","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1781957503439,"stop":1781957503439}],"start":1781957503439,"stop":1781957503439}

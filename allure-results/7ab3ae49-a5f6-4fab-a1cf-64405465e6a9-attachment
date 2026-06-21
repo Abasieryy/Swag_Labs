@@ -1,0 +1,8 @@
+2026-06-17 15:07:57 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-06-17 15:07:57 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-06-17 15:08:00 INFO  LoginTest:23 - Starting the test case to verify login functionality
+2026-06-17 15:08:00 INFO  LoginTest:24 - open site on url: https://www.saucedemo.com
+2026-06-17 15:08:00 DEBUG LoginTest:28 - site opened
+2026-06-17 15:08:00 DEBUG LoginTest:30 - Entered username: username2
+2026-06-17 15:08:00 DEBUG LoginTest:33 - Entered password:
+2026-06-17 15:08:00 DEBUG LoginTest:34 - Entered password: password2

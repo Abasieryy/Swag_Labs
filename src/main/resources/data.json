@@ -1,0 +1,14 @@
+{
+  "username": [
+    "standard_user1",
+    "locked_out_user1"
+  ],
+  "password": [
+    "secret_sauce",
+    "wrong_password"
+  ],
+  "fName": "Neymar",
+  "lName": "Jr.",
+  "zip": "101920",
+  "browser": "chrome"
+}
